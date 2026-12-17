@@ -1,0 +1,33 @@
+
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+Secrets.xcconfig
+
+# Certificates and provisioning profiles
+*.p12
+*.p8
+*.mobileprovision
+
+# Build archives
+*.ipa
+*.dSYM
+*.xcarchive
+
+# Logs
+*.log
